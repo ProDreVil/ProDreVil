@@ -16,7 +16,7 @@ A Computer Science student passionate on building tech projects, conceptualizing
 * ⚛️ Currently learning React and modern web development
 * 🎮 Enjoys building game-related projects
 * 🔥 Interested in chaotic video games
-* 🌱 Finding ways to avoid copyright
+* 🌱 Finding ways to avoid copyright infringement
 * 💞️ Looking to collaborate on world peace
 * 📫 DO NOT TOUCH THE SKY!
 
