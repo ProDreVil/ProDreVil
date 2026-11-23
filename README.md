@@ -53,7 +53,7 @@ A Computer Science student passionate on building tech projects, conceptualizing
 
 ### 💣 Autosweeper
 
-An automated Python bot that solves Minesweeper using logical deduction and pattern recognition.
+A personalized automated Python bot that solves Minesweeper using logical deduction and pattern recognition.
 
 ### 🎤 Verioke
 
