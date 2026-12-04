@@ -88,7 +88,6 @@ A roguelike ball survival game where you collect foods, choose enemies, and buy 
 
 ## 🎯 Current Goals
 
-* Improve software architecture skills
 * Contribute to open-source projects
 * Develop enjoyable video games
 
