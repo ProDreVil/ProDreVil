@@ -14,7 +14,7 @@ A Computer Science student passionate on building tech projects, conceptualizing
 * 💻 Interested in Software Development & AI
 * ➕ C++ is my favorite language but I'm working more on Python right now
 * ⚛️ Currently learning Godot and web-based game development
-* 🎮 Enjoys building game-related projects
+* 🎮 Enjoys building game projects
 * 🔥 Interested in chaotic video games
 * 🌱 Finding ways to avoid copyright infringement
 * 💞️ Looking to collaborate on world peace
