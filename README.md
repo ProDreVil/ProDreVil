@@ -63,7 +63,7 @@ A fuzzy logic based karaoke scoring system that compares sung notes and lyrics a
 
 A new flavor for the classic Snake and Ladders but with roguelite elements and bunch of power-ups!
 
-### ⚪ Scratch A Ton (Recreation Soon)
+### ⚪ Scratch A Ton (Godot Recreation Soon)
 
 A roguelike ball survival game where you collect foods, choose enemies, and buy upgrades to see how far you can get.
 
